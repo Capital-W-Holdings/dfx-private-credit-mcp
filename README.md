@@ -1,5 +1,7 @@
 # DFX Intelligence: MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-capital-w-holdings-dfx-private-credit-mcp-3be3fd07/badge.svg)](https://www.tensorblock.co/mcp/servers/github-capital-w-holdings-dfx-private-credit-mcp-3be3fd07)
+
 [![DFX Intelligence MCP server: quality and maintenance score on Glama](https://glama.ai/mcp/servers/Capital-W-Holdings/us-property-parcel-real-estate-debt/badges/score.svg)](https://glama.ai/mcp/servers/Capital-W-Holdings/us-property-parcel-real-estate-debt)
 
 **Private credit research for agents.** Ask which lenders finance a company, which BDCs hold a borrower's loans and when they mature, which sponsors a lender backs, and which institutions allocate to private credit. Every answer is built only from cited claims read from primary documents (BDC schedules of investments filed with the SEC, Form ADV and IAPD, public pension commitment reports), with the source and the observation date on every row.
